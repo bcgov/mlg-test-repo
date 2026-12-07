@@ -1,0 +1,7 @@
+name: Demo advanced CodeQL configuration
+
+paths:
+  - src
+
+queries:
+  - uses: security-extended
