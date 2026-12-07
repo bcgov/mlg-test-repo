@@ -1,0 +1,14 @@
+{
+  "name": "codeql-advanced-setup-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo repository for testing security configurations with active CodeQL advanced setup.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
