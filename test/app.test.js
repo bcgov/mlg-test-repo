@@ -34,6 +34,12 @@ test('reports healthy status', async () => {
   assert.deepEqual(await response.json(), { status: 'ok' });
 });
 
+test('serves the hello message as JSON', async () => {
+  const response = await fetch(`${baseUrl}/hello`);
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { message: 'Hello, world!' });
+}); 
+
 test('rejects unknown routes', async () => {
   const response = await fetch(`${baseUrl}/missing`);
   assert.equal(response.status, 404);

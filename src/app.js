@@ -17,6 +17,9 @@ export function createApp() {
       case '/health':
         response.end(JSON.stringify({ status: 'ok' }));
         break;
+      case '/hello':
+        response.end(JSON.stringify({ message: 'Hello, world!' }));
+        break;
       default:
         response.writeHead(404);
         response.end(JSON.stringify({ error: 'Not found' }));
