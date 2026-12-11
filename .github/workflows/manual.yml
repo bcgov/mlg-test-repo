@@ -3,6 +3,9 @@ name: "Manual Trigger Workflow"
 on:
   workflow_dispatch:
 
+permissions: 
+    contents: read
+
 jobs:
   manual-job:
     runs-on: ubuntu-latest
